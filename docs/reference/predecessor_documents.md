@@ -3,7 +3,7 @@
 *Version 1.0.0 · September 2026 · Active Inference Institute*
 
 > **Source.** Appendix C of *Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference*, Active Inference Institute Working Paper Series, Version 1.0.0, September 2026, [doi:10.5281/zenodo.23066904](https://doi.org/10.5281/zenodo.23066904). Referenced from the
-> [Working Group Charter](working_group_charter.md) and the [Operating Procedures](operating_procedures.md).
+> [Working Group Charter](../governance/working_group_charter.md) and the [Operating Procedures](../governance/operating_procedures.md).
 
 The draft Charter and Operating Procedures in Appendices A and B draw on the governance frameworks of established technical coordination bodies. The following primary documents are publicly available and are commended to participants in the Charter Development Session for review prior to the November 2026 Symposium.
 
