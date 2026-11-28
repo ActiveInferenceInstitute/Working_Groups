@@ -12,9 +12,9 @@ land here and are recorded in the commit history.
 
 | Document | Version | Source in the paper | Purpose |
 | --- | --- | --- | --- |
-| [Working Group Charter](working_group_charter.md) | 1.0.0 (draft) | Appendix A | Name, purpose, membership, officers, meetings, decision-making, deliverables, IP, conflict of interest, amendment, dissolution, and pilot evaluation. |
-| [Operating Procedures](operating_procedures.md) | 1.0.0 (draft) | Appendix B | Meeting conduct, agenda and minutes, deliverable development, authorship, transparency, onboarding, inactivity, and review cadence. |
-| [Predecessor Governance Documents and Resources](predecessor_documents.md) | 1.0.0 | Appendix C | Annotated bibliography of the governance frameworks (IEEE TAB, IETF RFC 2418/5378, W3C Process, IRS Form 1023 sample policy, ANSI Essential Requirements) that inform the Charter and Procedures. |
+| [Working Group Charter](governance/working_group_charter.md) | 1.0.0 (draft) | Appendix A | Name, purpose, membership, officers, meetings, decision-making, deliverables, IP, conflict of interest, amendment, dissolution, and pilot evaluation. |
+| [Operating Procedures](governance/operating_procedures.md) | 1.0.0 (draft) | Appendix B | Meeting conduct, agenda and minutes, deliverable development, authorship, transparency, onboarding, inactivity, and review cadence. |
+| [Predecessor Governance Documents and Resources](reference/predecessor_documents.md) | 1.0.0 | Appendix C | Annotated bibliography of the governance frameworks (IEEE TAB, IETF RFC 2418/5378, W3C Process, IRS Form 1023 sample policy, ANSI Essential Requirements) that inform the Charter and Procedures. |
 
 ## Status
 
@@ -41,3 +41,10 @@ the Charter are not yet published: the **Domain Working Group Charter Template**
 - [Repository README](../README.md) — overview, candidate domains, and timeline.
 - [Position paper artifacts](../paper/) — the published PDF, DOCX, and EPUB.
 - [Citation metadata](../CITATION.cff) — machine-readable citation record.
+
+## Documentation by topic
+
+- [Governance](governance/README.md)
+- [Reference](reference/README.md)
+- [Manuscript source and render](manuscript/README.md)
+- [All documentation pages](documentation-index.md)

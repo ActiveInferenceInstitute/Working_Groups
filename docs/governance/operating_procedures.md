@@ -16,7 +16,7 @@
 > **Comment or propose a change** by [opening an issue](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/new/choose) in this repository.
 >
 > Companion documents: [Working Group Charter](working_group_charter.md) (Appendix A) ·
-> [Predecessor Governance Documents and Resources](predecessor_documents.md) (Appendix C).
+> [Predecessor Governance Documents and Resources](../reference/predecessor_documents.md) (Appendix C).
 
 ## Contents
 

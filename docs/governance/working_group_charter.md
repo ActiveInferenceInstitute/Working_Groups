@@ -16,7 +16,7 @@
 > **Comment or propose a change** by [opening an issue](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/new/choose) in this repository.
 >
 > Companion documents: [Operating Procedures](operating_procedures.md) (Appendix B) ·
-> [Predecessor Governance Documents and Resources](predecessor_documents.md) (Appendix C).
+> [Predecessor Governance Documents and Resources](../reference/predecessor_documents.md) (Appendix C).
 
 ## Contents
 
@@ -35,7 +35,7 @@
 
 ---
 
-***Predecessor sources.** This Charter draws on governance models of IEEE Technical Committees, the IETF Working Group process (RFC 2418), the W3C Process Document, the IRS Form 1023 sample conflict-of-interest policy, and the ANSI Essential Requirements. Per-provision sources and, where no predecessor applies, the design rationale appear in the footnotes to this appendix. A bibliography of predecessor documents appears in [Appendix C](predecessor_documents.md).[^1]*
+***Predecessor sources.** This Charter draws on governance models of IEEE Technical Committees, the IETF Working Group process (RFC 2418), the W3C Process Document, the IRS Form 1023 sample conflict-of-interest policy, and the ANSI Essential Requirements. Per-provision sources and, where no predecessor applies, the design rationale appear in the footnotes to this appendix. A bibliography of predecessor documents appears in [Appendix C](../reference/predecessor_documents.md).[^1]*
 
 ## ARTICLE I: NAME AND AFFILIATION
 

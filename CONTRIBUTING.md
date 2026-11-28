@@ -3,8 +3,8 @@
 Thank you for helping shape the Active Inference Institute Working Groups.
 Everything here is public, and so is every comment.
 
-The draft [Charter](docs/working_group_charter.md) and
-[Operating Procedures](docs/operating_procedures.md) are open to community
+The draft [Charter](docs/governance/working_group_charter.md) and
+[Operating Procedures](docs/governance/operating_procedures.md) are open to community
 review, comment, and suggested changes, and to amendment before or at the
 Charter Development Session of the 6th Applied Active Inference Symposium
 (online, 12–13 November 2026).
