@@ -1,5 +1,7 @@
 # Active Inference Institute — Working Groups
 
+[Manuscript source and rendering](docs/manuscript/README.md).
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23066904.svg)](https://doi.org/10.5281/zenodo.23066904)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -40,9 +42,9 @@ is in [`docs/README.md`](docs/README.md).
 
 | Document | Version | Source in the position paper |
 | --- | --- | --- |
-| [Working Group Charter](docs/working_group_charter.md) | 1.0.0 (draft) | Appendix A |
-| [Operating Procedures](docs/operating_procedures.md) | 1.0.0 (draft) | Appendix B |
-| [Predecessor Governance Documents and Resources](docs/predecessor_documents.md) | 1.0.0 | Appendix C |
+| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.0 (draft) | Appendix A |
+| [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (draft) | Appendix B |
+| [Predecessor Governance Documents and Resources](docs/reference/predecessor_documents.md) | 1.0.0 | Appendix C |
 
 The files in [`docs/`](docs/) are the living versions of the paper's
 appendices. The published paper (on Zenodo, and mirrored unchanged in
@@ -133,8 +135,8 @@ Community suggestion for consideration:
 
 ## How to participate
 
-1. **Read** the [Charter](docs/working_group_charter.md) and
-   [Operating Procedures](docs/operating_procedures.md).
+1. **Read** the [Charter](docs/governance/working_group_charter.md) and
+   [Operating Procedures](docs/governance/operating_procedures.md).
 2. **Comment or propose a change** by
    [opening an issue](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/new).
    Name the document and section, the concern, and the change that would
