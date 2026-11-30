@@ -17,6 +17,7 @@ Public home of the Active Inference Institute Working Groups initiative: draft f
 | Path | Contents |
 | --- | --- |
 | [`docs/`](docs/README.md) | Living draft documents: Charter, Operating Procedures, Predecessor Documents |
+| [`docs/manuscript/`](docs/manuscript/README.md) | Source edition and pinned Template render and validation procedure |
 | [`paper/`](paper/README.md) | Unchanged published paper artifacts (PDF, DOCX, EPUB); do not edit |
 | [`README.md`](README.md) | Repository overview, candidate domains, timeline |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Comment and change-proposal process |
@@ -44,9 +45,6 @@ Public home of the Active Inference Institute Working Groups initiative: draft f
 | --- | --- | --- |
 | `docs` | `ls docs` | `.` |
 | `inventory` | `git ls-files` | `.` |
-
-There is no build or test suite: the repository contains Markdown documents
-(`docs/`), the published paper artifacts (`paper/`), and `CITATION.cff`.
 
 ## InstituteOS sidecar
 

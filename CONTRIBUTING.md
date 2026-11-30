@@ -5,9 +5,9 @@ Everything here is public, and so is every comment.
 
 The draft [Charter](docs/governance/working_group_charter.md) and
 [Operating Procedures](docs/governance/operating_procedures.md) are open to community
-review, comment, and suggested changes, and to amendment before or at the
-Charter Development Session of the 6th Applied Active Inference Symposium
-(online, 12–13 November 2026).
+review, comment, and suggested changes. The [position paper's session proposal](docs/manuscript/11_charter_session.md)
+describes the agenda and adoption process proposed for the 6th Applied Active
+Inference Symposium, dated 12–13 November 2026.
 
 ## Comment on the founding documents
 
@@ -21,8 +21,8 @@ that states:
 3. **The proposed change**: replacement text if you can, or the change that
    would resolve the concern.
 
-This mirrors the structure of a formal objection under Charter §6.6, so a
-comment can be carried into the Charter Development Session as written.
+This mirrors the structure of a formal objection under Charter §6.6 and ties a
+comment to the provision it would change.
 
 ## Propose a text change
 

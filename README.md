@@ -6,10 +6,10 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 This repository is the public home of the Active Inference Institute (AII)
-Working Groups initiative: the draft founding documents, and the place to
-review and comment on them ahead of the **Charter Development Session** at the
-[6th Applied Active Inference Symposium](https://symposium.activeinference.institute/)
-(online, 12–13 November 2026).
+Working Groups initiative and its draft founding documents. Review the drafts
+and share comments here. The [Charter Development Session proposal](docs/manuscript/11_charter_session.md)
+was prepared for the [6th Applied Active Inference Symposium](https://symposium.activeinference.institute/),
+dated 12–13 November 2026.
 
 - **Website:** <https://activeinference.institute/working-groups/>
 - **Position paper:** *Coordinating the Field: The Case for Ecosystem-Level
@@ -49,9 +49,7 @@ is in [`docs/README.md`](docs/README.md).
 The files in [`docs/`](docs/) are the living versions of the paper's
 appendices. The published paper (on Zenodo, and mirrored unchanged in
 [`paper/`](paper/)) is a fixed snapshot; later changes land in `docs/` and are
-recorded in the commit history. Both drafts are offered as a starting point:
-they carry no force until adopted at the Symposium (provisionally) and
-ratified within 90 days afterward.
+recorded in the commit history. Both drafts are offered for community review.
 
 Two documents referenced by the Charter are not yet published: the **Domain
 Working Group Charter Template** (Charter §10.3) and the **AII Intellectual
@@ -126,9 +124,11 @@ Community suggestion for consideration:
 
 ## Founding timeline
 
+The position paper proposed this sequence for reviewing and adopting the drafts.
+
 | When | What |
 | --- | --- |
-| Now – November 2026 | Public review of the draft Charter and Operating Procedures in this repository. |
+| Before the proposed November 2026 session | Public review of the draft Charter and Operating Procedures in this repository. |
 | Phase 1 — Symposium, 12–13 November 2026 | Provisional adoption of the Charter and Operating Procedures (90-day period); constitution of the Field group and of every non-deferred domain that meets the conditions; election of interim Chairs and Vice Chairs; a 90-day Phase 2 calendar; provisional adoption of the seven-stage assessment framework as starting text. |
 | Phase 2 — within 90 days | Ratification of the final documents by a two-thirds supermajority of the combined active membership; confirmation of the framework starting text; Year One Work Plans; officer elections under the ratified Charter. |
 | Within 12 months | Pilot evaluation and stop rule (Charter Article XII). |
@@ -141,15 +141,14 @@ Community suggestion for consideration:
    [opening an issue](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/new).
    Name the document and section, the concern, and the change that would
    resolve it (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
-3. **Register for the Symposium** (free, online) at
-   <https://registersymposium2026.activeinference.institute/>. The Charter
-   Development Session is open to all registered participants, with remote
-   participation, and attending carries no obligation to join a group.
+3. **Review the dated session proposal** in the
+   [position paper](docs/manuscript/11_charter_session.md) for the proposed
+   agenda and adoption process.
 4. **Express interest** in the Field Working Group or a domain group by opening
    an issue that names the group and the role(s) you could fill
    (active-inference expert, domain practitioner, or implementation maintainer
-   or user). This helps organizers plan the session; it is not by itself the
-   written commitment described in Charter §3.4.
+   or user). This records your interest for the organizers. Charter §3.4
+   describes the separate written commitment for membership.
 
 Active members are expected to attend four quarterly meetings of about ninety
 minutes and to contribute to at least one year-one product. All meetings are
@@ -160,6 +159,7 @@ remote.
 | Path | Contents |
 | --- | --- |
 | [`docs/`](docs/README.md) | Living versions of the Charter, Operating Procedures, and predecessor documents (see the [documentation index](docs/README.md)) |
+| [`docs/manuscript/`](docs/manuscript/README.md) | Source edition of the position paper and its pinned Template render and validation commands |
 | [`paper/`](paper/README.md) | The position paper as published on Zenodo (v1.0.0; PDF, DOCX, EPUB; unchanged copies) |
 | [`CITATION.cff`](CITATION.cff) | Citation metadata for the position paper |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to comment, propose text changes, and express interest in a group |
@@ -167,9 +167,6 @@ remote.
 | [`TODO.md`](TODO.md) | Owner-facing documentation gaps and decisions |
 | [`LICENSE`](LICENSE) | CC BY 4.0 license text |
 | [`.aii/`](.aii/README.md) | Committed InstituteOS metadata sidecar |
-
-There is no build, packaging, or test suite: the repository holds Markdown
-documents and the published PDF, DOCX, and EPUB files.
 
 ## Related resources
 
