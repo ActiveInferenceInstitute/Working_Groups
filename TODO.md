@@ -10,8 +10,8 @@ blocker: the repository is documents and published paper artifacts.
       §10.3. It is currently announced as forthcoming in the README.
 - [ ] Publish the **AII Intellectual Property Policy, AII-POL-IP-001** referenced
       by Charter §8.5 (to be adopted by the AII Board before final ratification).
-- [ ] Populate [`docs/`](docs/) with the adopted versions after the Symposium;
-      the current files are 1.0.0 drafts and are expected to change.
+- [ ] Update [`docs/`](docs/) with any amendments made at or after the
+      12–13 November 2026 session (none recorded yet).
 
 ## Known defects
 
@@ -26,8 +26,11 @@ blocker: the repository is documents and published paper artifacts.
 
 ## Owner decisions
 
-- [ ] Adopt or amend the Charter and Operating Procedures at the Charter
-      Development Session (12–13 November 2026) and ratify them within 90 days.
+- [x] Adopt the Charter at the Charter Development Session (12–13 November
+      2026): adopted.
+- [ ] Record the Operating Procedures' status after the session (TBD).
+- [ ] Record which groups were constituted and the interim officers (TBD).
+- [ ] Record the Phase 2 ratification deadline and outcome (TBD).
 - [ ] Decide whether to add CI (for example a Markdown link check). It is
       deliberately absent today; there is no code or dependency surface.
 - [ ] Appoint the non-voting AII Liaison required by the Charter once groups are

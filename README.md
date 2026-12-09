@@ -6,10 +6,11 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 This repository is the public home of the Active Inference Institute (AII)
-Working Groups initiative and its draft founding documents. Review the drafts
-and share comments here. The [Charter Development Session proposal](docs/manuscript/11_charter_session.md)
-was prepared for the [6th Applied Active Inference Symposium](https://symposium.activeinference.institute/),
-dated 12–13 November 2026.
+Working Groups initiative and its founding documents. The Working Group Charter
+was adopted at the Charter Development Session of the
+[6th Applied Active Inference Symposium](https://symposium.activeinference.institute/),
+12–13 November 2026 (see the [session proposal](docs/manuscript/11_charter_session.md)).
+Share comments on the documents here.
 
 - **Website:** <https://activeinference.institute/working-groups/>
 - **Position paper:** *Coordinating the Field: The Case for Ecosystem-Level
@@ -42,14 +43,14 @@ is in [`docs/README.md`](docs/README.md).
 
 | Document | Version | Source in the position paper |
 | --- | --- | --- |
-| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.0 (draft) | Appendix A |
-| [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (draft) | Appendix B |
+| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.0 (adopted, Nov 2026 session) | Appendix A |
+| [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (draft; status TBD) | Appendix B |
 | [Predecessor Governance Documents and Resources](docs/reference/predecessor_documents.md) | 1.0.0 | Appendix C |
 
 The files in [`docs/`](docs/) are the living versions of the paper's
 appendices. The published paper (on Zenodo, and mirrored unchanged in
 [`paper/`](paper/)) is a fixed snapshot; later changes land in `docs/` and are
-recorded in the commit history. Both drafts are offered for community review.
+recorded in the commit history.
 
 Two documents referenced by the Charter are not yet published: the **Domain
 Working Group Charter Template** (Charter §10.3) and the **AII Intellectual
@@ -132,6 +133,10 @@ The position paper proposed this sequence for reviewing and adopting the drafts.
 | Phase 1 — Symposium, 12–13 November 2026 | Provisional adoption of the Charter and Operating Procedures (90-day period); constitution of the Field group and of every non-deferred domain that meets the conditions; election of interim Chairs and Vice Chairs; a 90-day Phase 2 calendar; provisional adoption of the seven-stage assessment framework as starting text. |
 | Phase 2 — within 90 days | Ratification of the final documents by a two-thirds supermajority of the combined active membership; confirmation of the framework starting text; Year One Work Plans; officer elections under the ratified Charter. |
 | Within 12 months | Pilot evaluation and stop rule (Charter Article XII). |
+
+**Outcome so far.** Phase 1: the Charter was adopted at the 12–13 November 2026
+session; the status of the Operating Procedures, which groups were constituted
+and the interim officers are TBD. Phase 2: ratification status and deadline TBD.
 
 ## How to participate
 

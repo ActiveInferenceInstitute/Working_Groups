@@ -12,17 +12,18 @@ land here and are recorded in the commit history.
 
 | Document | Version | Source in the paper | Purpose |
 | --- | --- | --- | --- |
-| [Working Group Charter](governance/working_group_charter.md) | 1.0.0 (draft) | Appendix A | Name, purpose, membership, officers, meetings, decision-making, deliverables, IP, conflict of interest, amendment, dissolution, and pilot evaluation. |
-| [Operating Procedures](governance/operating_procedures.md) | 1.0.0 (draft) | Appendix B | Meeting conduct, agenda and minutes, deliverable development, authorship, transparency, onboarding, inactivity, and review cadence. |
+| [Working Group Charter](governance/working_group_charter.md) | 1.0.0 (adopted, Nov 2026 session) | Appendix A | Name, purpose, membership, officers, meetings, decision-making, deliverables, IP, conflict of interest, amendment, dissolution, and pilot evaluation. |
+| [Operating Procedures](governance/operating_procedures.md) | 1.0.0 (draft; status TBD) | Appendix B | Meeting conduct, agenda and minutes, deliverable development, authorship, transparency, onboarding, inactivity, and review cadence. |
 | [Predecessor Governance Documents and Resources](reference/predecessor_documents.md) | 1.0.0 | Appendix C | Annotated bibliography of the governance frameworks (IEEE TAB, IETF RFC 2418/5378, W3C Process, IRS Form 1023 sample policy, ANSI Essential Requirements) that inform the Charter and Procedures. |
 
 ## Status
 
-The Working Group Charter and Operating Procedures are **drafts for community
-review**; the Predecessor Governance Documents and Resources is a reference
-bibliography. The [session proposal](manuscript/11_charter_session.md) for the
-6th Applied Active Inference Symposium, dated 12–13 November 2026, describes
-provisional adoption and ratification within 90 days. Two further documents
+The Working Group Charter was **adopted** at the Charter Development Session of
+the 6th Applied Active Inference Symposium, 12–13 November 2026; its Phase 2
+ratification status and deadline are TBD. The status of the Operating
+Procedures after that session is TBD. The Predecessor Governance Documents and
+Resources is a reference bibliography. The [session proposal](manuscript/11_charter_session.md)
+describes the adoption process proposed for the session. Two further documents
 referenced by the Charter are not yet published: the **Domain Working Group Charter Template**
 (Charter §10.3) and the **AII Intellectual Property Policy, AII-POL-IP-001**
 (Charter §8.5).
