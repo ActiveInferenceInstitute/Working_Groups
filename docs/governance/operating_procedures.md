@@ -7,6 +7,8 @@
 > Inference Symposium (November 2026). It carries no force until adopted under the process described
 > in the position paper (provisional adoption at the Symposium; ratification within 90 days).
 >
+> **Status after the 12–13 November 2026 session: TBD.**
+>
 > **Source.** Appendix B of *Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference*, Active Inference Institute Working Paper Series, Version 1.0.0, September 2026, [doi:10.5281/zenodo.23066904](https://doi.org/10.5281/zenodo.23066904).
 > This file is the living version of that appendix: where it differs from the published PDF, this
 > file reflects later changes, recorded in this repository's commit history.

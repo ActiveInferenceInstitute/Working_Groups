@@ -1,6 +1,6 @@
 # Agent guide — Working_Groups
 
-Public home of the Active Inference Institute Working Groups initiative: draft founding documents and the reviewed position paper Coordinating the Field (doi:10.5281/zenodo.23066904).
+Public home of the Active Inference Institute Working Groups initiative: founding documents (Charter adopted 12–13 Nov 2026; Operating Procedures status TBD) and the reviewed position paper Coordinating the Field (doi:10.5281/zenodo.23066904).
 
 ## Working notes
 
@@ -16,7 +16,7 @@ Public home of the Active Inference Institute Working Groups initiative: draft f
 
 | Path | Contents |
 | --- | --- |
-| [`docs/`](docs/README.md) | Living draft documents: Charter, Operating Procedures, Predecessor Documents |
+| [`docs/`](docs/README.md) | Living founding documents: Charter (adopted), Operating Procedures (draft; status TBD), Predecessor Documents |
 | [`docs/manuscript/`](docs/manuscript/README.md) | Source edition and pinned Template render and validation procedure |
 | [`paper/`](paper/README.md) | Unchanged published paper artifacts (PDF, DOCX, EPUB); do not edit |
 | [`README.md`](README.md) | Repository overview, candidate domains, timeline |

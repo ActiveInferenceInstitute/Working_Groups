@@ -1,11 +1,10 @@
 # Active Inference Institute Working Group Charter
 
-*Version 1.0.0 (draft) · September 2026 · Active Inference Institute · For Community Review and Adoption at the November 2026 Symposium*
+*Version 1.0.0 · adopted at the Charter Development Session, 12–13 November 2026 · Active Inference Institute*
 
-> **Status: draft for community review.** This document is offered as a starting draft for adoption,
-> amendment, or replacement at the Charter Development Session of the Sixth Annual Applied Active
-> Inference Symposium (November 2026). It carries no force until adopted under the process described
-> in the position paper (provisional adoption at the Symposium; ratification within 90 days).
+> **Status: adopted.** This Charter was adopted at the Charter Development Session of the Sixth
+> Annual Applied Active Inference Symposium, 12–13 November 2026. Phase 2 ratification status and
+> deadline: TBD.
 >
 > **Source.** Appendix A of *Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference*, Active Inference Institute Working Paper Series, Version 1.0.0, September 2026, [doi:10.5281/zenodo.23066904](https://doi.org/10.5281/zenodo.23066904).
 > This file is the living version of that appendix: where it differs from the published PDF, this
