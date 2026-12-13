@@ -56,3 +56,7 @@ Begin with the [source edition](manuscript/01_source_edition.md) and use the
 [assessment framework](manuscript/09_assessment_framework.md) to identify a proposed
 coordination practice. Then compare it with the adopted charter before treating it as a
 requirement. Keep the archival publication distinct from later amendments.
+
+## Membership discussion
+
+[Compare three, four and five participants](reference/membership_floor.md) across formation, active membership, officer availability and voting. The comparison leaves the adopted Charter unchanged.
