@@ -30,3 +30,4 @@
 - [LaTeX preamble](manuscript/preamble.md)
 - [Reference](reference/README.md)
 - [Predecessor Governance Documents and Resources](reference/predecessor_documents.md)
+- [Membership floors and decision thresholds](reference/membership_floor.md)
