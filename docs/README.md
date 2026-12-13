@@ -49,3 +49,10 @@ referenced by the Charter are not yet published: the **Domain Working Group Char
 - [Reference](reference/README.md)
 - [Manuscript source and render](manuscript/README.md)
 - [All documentation pages](documentation-index.md)
+
+## How does a coordination proposal become a governance rule?
+
+Begin with the [source edition](manuscript/01_source_edition.md) and use the
+[assessment framework](manuscript/09_assessment_framework.md) to identify a proposed
+coordination practice. Then compare it with the adopted charter before treating it as a
+requirement. Keep the archival publication distinct from later amendments.
