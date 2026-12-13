@@ -1,0 +1,34 @@
+{
+  "schema": "aii-host-skill-bundle/v1",
+  "host_repository": "ActiveInferenceInstitute/Working_Groups",
+  "host_baseline": "dc0ad5c1c9f98415315ad92b45b0e2fdb61e9de1",
+  "skills_source": {
+    "repository": "ActiveInferenceInstitute/aii-active-inference-skills",
+    "commit": "a51b4323f4aab07011948cb223203b9410a256e5"
+  },
+  "selected_ids": [
+    "aii-check-readiness"
+  ],
+  "selection": {
+    "repository": "ActiveInferenceInstitute/Working_Groups",
+    "revision": "5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374",
+    "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md",
+    "direct_skills": [
+      "aii-check-readiness"
+    ],
+    "prerequisite_skills": [],
+    "routes": [
+      {
+        "route_id": "repo-1388140643",
+        "revision": "5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374",
+        "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md",
+        "runtime": null,
+        "skills": [
+          "aii-check-readiness"
+        ],
+        "qualification": "reference",
+        "run_ids": []
+      }
+    ]
+  }
+}
