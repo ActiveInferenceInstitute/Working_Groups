@@ -1,34 +1,34 @@
 {
-  "schema": "aii-host-skill-bundle/v1",
+  "host_baseline": "8376ac299ceaf87429cd7c8dafc8e8690bb342b0",
   "host_repository": "ActiveInferenceInstitute/Working_Groups",
-  "host_baseline": "dc0ad5c1c9f98415315ad92b45b0e2fdb61e9de1",
-  "skills_source": {
-    "repository": "ActiveInferenceInstitute/aii-active-inference-skills",
-    "commit": "a51b4323f4aab07011948cb223203b9410a256e5"
-  },
+  "schema": "aii-host-skill-bundle/v1",
   "selected_ids": [
     "aii-check-readiness"
   ],
   "selection": {
-    "repository": "ActiveInferenceInstitute/Working_Groups",
-    "revision": "5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374",
-    "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md",
     "direct_skills": [
       "aii-check-readiness"
     ],
     "prerequisite_skills": [],
+    "repository": "ActiveInferenceInstitute/Working_Groups",
+    "revision": "5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374",
     "routes": [
       {
-        "route_id": "repo-1388140643",
+        "qualification": "reference",
         "revision": "5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374",
-        "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md",
+        "route_id": "repo-1388140643",
+        "run_ids": [],
         "runtime": null,
         "skills": [
           "aii-check-readiness"
         ],
-        "qualification": "reference",
-        "run_ids": []
+        "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md"
       }
-    ]
+    ],
+    "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md"
+  },
+  "skills_source": {
+    "commit": "bf2042e70430b9ec5787559c7fca26b87d3c15aa",
+    "repository": "ActiveInferenceInstitute/aii-active-inference-skills"
   }
 }
