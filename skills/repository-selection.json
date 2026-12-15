@@ -1,5 +1,5 @@
 {
-  "host_baseline": "8376ac299ceaf87429cd7c8dafc8e8690bb342b0",
+  "host_baseline": "b22e7a00ed500ea19a677c6056912b8d8520a064",
   "host_repository": "ActiveInferenceInstitute/Working_Groups",
   "schema": "aii-host-skill-bundle/v1",
   "selected_ids": [
@@ -28,7 +28,7 @@
     "url": "https://github.com/ActiveInferenceInstitute/Working_Groups/blob/5672c5f698e2a1e33cf6ca14c8ea64fcdc77f374/docs/governance/operating_procedures.md"
   },
   "skills_source": {
-    "commit": "bf2042e70430b9ec5787559c7fca26b87d3c15aa",
+    "commit": "472c77a40b751349e09583bae328e5879249ee55",
     "repository": "ActiveInferenceInstitute/aii-active-inference-skills"
   }
 }
