@@ -27,10 +27,12 @@ blocker: the repository is documents and published paper artifacts.
 ## Owner decisions
 
 - [x] Adopt the Charter at the Charter Development Session (12–13 November
-      2026): adopted.
-- [ ] Record the Operating Procedures' status after the session (TBD).
+      2026): provisionally adopted on 13 November 2026.
+- [x] Record the Operating Procedures' status after the session: provisionally
+      adopted on 13 November 2026.
 - [ ] Record which groups were constituted and the interim officers (TBD).
-- [ ] Record the Phase 2 ratification deadline and outcome (TBD).
+- [x] Record the Phase 2 ratification deadline: 11 February 2027.
+- [ ] Record the Phase 2 ratification outcome (pending).
 - [ ] Decide whether to add CI (for example a Markdown link check). It is
       deliberately absent today; there is no code or dependency surface.
 - [ ] Appoint the non-voting AII Liaison required by the Charter once groups are
