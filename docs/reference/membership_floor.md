@@ -2,8 +2,9 @@
 
 **Discussion note for [issue 3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3).**
 The adopted [Charter, version 1.0.0](../governance/working_group_charter.md#article-iii-membership)
-sets both thresholds at five. The three- and four-person options remain
-proposals.
+sets the formation floor (§3.4) at three and the continuation floor (§3.3)
+at five active members. The four- and five-person formation options, and a
+lower continuation floor, remain proposals.
 
 ## Which people count?
 
@@ -14,7 +15,7 @@ A group's formation and its continuing operation have separate tests.
   A field group needs a maintainer or active user of an implementation
   in the initial comparison. A domain group needs both active-inference
   expertise and an active practitioner in its domain. One person can meet
-  both domain requirements and still counts once. If five people commit
+  both domain requirements and still counts once. If three people commit
   in writing but none has active-inference expertise, §3.4(b) allows a
   Scientific Advisory Board member or another active-inference expert
   to volunteer as a regular member to supply that role.
@@ -27,12 +28,11 @@ A group's formation and its continuing operation have separate tests.
   remains constituted but inactive at its first regular meeting. Vacancies
   that persist for ninety days after constitution pause the group.
 
-Consider four written commitments to a domain product. One person meets both
-role requirements. The proposal meets the role test but remains below today's
-formation floor. With a four-person formation floor it could qualify. If
-the operating floor stayed at five, even four active founders would still
-need another active member to satisfy §3.3. A proposal to change only
-formation should address that gap explicitly.
+Consider three written commitments to a domain product. One person meets both
+role requirements, so the commitments meet the role test and today's formation
+floor of three. Because the continuation floor stays at five, even three active
+founders would need two more active members to satisfy §3.3. Any proposal that
+changes only one of the two floors should address that gap explicitly.
 
 ## How many people can make a decision?
 
