@@ -1,6 +1,6 @@
 # Active Inference Institute Working Group Charter
 
-*Version 1.0.0 · adopted at the Charter Development Session, 12–13 November 2026 · Active Inference Institute*
+*Version 1.0.1 · adopted at the Charter Development Session, 12–13 November 2026; formation floor revised to three (§3.4), 19 December 2026 · Active Inference Institute*
 
 > **Status: adopted.** This Charter was adopted at the Charter Development Session of the Sixth
 > Annual Applied Active Inference Symposium, 12–13 November 2026. Phase 2 ratification status and
@@ -62,11 +62,11 @@
 
 **Section 3.3. Minimum active membership.** Each Working Group shall maintain a minimum of five active members to remain in operation. A member is "active" if they have attended at least one meeting and contributed to at least one deliverable activity in the preceding six months.[^11]
 
-**Section 3.4. Formation Floor and Product-Fit Participation.** A Working Group shall not be constituted at the founding Symposium, or thereafter, unless at least five individuals have committed in writing to the group's year-one product and the applicable participation conditions in this section are met. Five is the number proposed to the Symposium. The Symposium may amend this number in the provisional Charter. After constitution, this number may be changed only under Article X.[^12]
+**Section 3.4. Formation Floor and Product-Fit Participation.** A Working Group shall not be constituted at the founding Symposium, or thereafter, unless at least three individuals have committed in writing to the group's year-one product and the applicable participation conditions in this section are met. Three is the number set in the provisional Charter, replacing the five proposed to the Symposium. After constitution, this number may be changed only under Article X.[^12]
 
-**(a) Field Working Group.** The five written commitments must include at least one individual who maintains or actively uses an implementation included in the initial comparison set. Representation from every named implementation is not required at founding.[^13]
+**(a) Field Working Group.** The three written commitments must include at least one individual who maintains or actively uses an implementation included in the initial comparison set. Representation from every named implementation is not required at founding.[^13]
 
-**(b) Domain working groups.** The five written commitments must include at least one active-inference expert and at least one domain practitioner who is actively working in the domain. An individual who is both an active-inference expert and actively working in the domain may satisfy both role requirements and counts as one of the five. An active-inference expert who is not actively working in the domain does not count as the domain practitioner. If a candidate domain has five written commitments but no active-inference expert, an SAB member or other active-inference expert may volunteer to join as a regular member under Section 3.1 to supply that role. SAB members join that role by volunteering. They are not assigned.[^14]
+**(b) Domain working groups.** The three written commitments must include at least one active-inference expert and at least one domain practitioner who is actively working in the domain. An individual who is both an active-inference expert and actively working in the domain may satisfy both role requirements and counts as one of the three. An active-inference expert who is not actively working in the domain does not count as the domain practitioner. If a candidate domain has three written commitments but no active-inference expert, an SAB member or other active-inference expert may volunteer to join as a regular member under Section 3.1 to supply that role. SAB members join that role by volunteering. They are not assigned.[^14]
 
 **(c) Suggestion list.** Interest below the floor, or a candidate that meets the numeric floor but not the product-fit conditions, leaves the domain on the suggestion list. Every non-deferred candidate domain that independently meets the floor and the domain conditions shall be constituted. Domains that do not meet those conditions at founding remain on the suggestion list and may form later when they meet them.[^15]
 
@@ -210,7 +210,7 @@ Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 
 [^10]: ANSI ER §1.1: voting membership shall not be conditional upon membership in any organization. TAB §4.2.A.2 is the opposite pattern (Society membership on payment of dues) and is not followed. Uncompensated service unless the Board separately authorizes payment is a 501(c)(3) control, not a predecessor rule.
 
-[^11]: RFC 2418 §2.1 typically expects four or five active management participants plus a larger meeting and list cohort. Five is taken as the constitution and continuance floor, not as IETF’s larger attendance expectation. The six-month activity test (one meeting and one deliverable contribution) is proposal-specific. RFC 2418 has no formal membership roster.
+[^11]: RFC 2418 §2.1 typically expects four or five active management participants plus a larger meeting and list cohort. Five is taken as the continuance floor (the formation floor in §3.4 is three), not as IETF’s larger attendance expectation. The six-month activity test (one meeting and one deliverable contribution) is proposal-specific. RFC 2418 has no formal membership roster.
 
 [^12]: RFC 2418 §2.1: interest must be broad enough that the group is not a single-vendor activity. W3C §3.4.1: every group must have a charter before it operates. Written commitments to a named year-one product, Symposium authority to amend the number, and Article X for later changes are proposal-specific.
 
