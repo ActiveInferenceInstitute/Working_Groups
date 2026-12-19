@@ -1,10 +1,9 @@
 # What changes if a Working Group starts with three, four or five people?
 
 **Discussion note for [issue 3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3).**
-The adopted [Charter, version 1.0.0](../governance/working_group_charter.md#article-iii-membership)
-sets the formation floor (§3.4) at three and the continuation floor (§3.3)
-at five active members. The four- and five-person formation options, and a
-lower continuation floor, remain proposals.
+The provisionally adopted [Charter, version 1.0.2](../governance/working_group_charter.md#article-iii-membership)
+sets both the formation floor (§3.4) and the continuation floor (§3.3)
+at three. The four- and five-person options remain proposals.
 
 ## Which people count?
 
@@ -30,9 +29,9 @@ A group's formation and its continuing operation have separate tests.
 
 Consider three written commitments to a domain product. One person meets both
 role requirements, so the commitments meet the role test and today's formation
-floor of three. Because the continuation floor stays at five, even three active
-founders would need two more active members to satisfy §3.3. Any proposal that
-changes only one of the two floors should address that gap explicitly.
+floor of three. The continuation floor is also three, so three active founders
+satisfy §3.3 as well. Any proposal that changes only one of the two floors
+should address the gap between them explicitly.
 
 ## How many people can make a decision?
 
@@ -81,5 +80,5 @@ active roster through a recusal or abstention alone.
    vote, Board review and concurrence, and two-thirds approval of the
    combined active membership of all constituted groups are required.
    The final-deliverable vote counts above do not give the amendment
-   threshold. The [document status](../README.md#status) lists Phase 2
-   ratification and its deadline as undetermined.
+   threshold. The [document status](../README.md#status) gives the ratification
+   period as running to 11 February 2027.
