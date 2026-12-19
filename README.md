@@ -43,7 +43,7 @@ is in [`docs/README.md`](docs/README.md).
 
 | Document | Version | Source in the position paper |
 | --- | --- | --- |
-| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.0 (adopted, Nov 2026 session) | Appendix A |
+| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.1 (adopted, Nov 2026 session; formation floor three) | Appendix A |
 | [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (draft; status TBD) | Appendix B |
 | [Predecessor Governance Documents and Resources](docs/reference/predecessor_documents.md) | 1.0.0 | Appendix C |
 
@@ -84,12 +84,12 @@ written charter with public outputs.
    assessment against the agreed framework.
 4. A published go/no-go on the group's continuation.
 
-**Formation floor.** A group is constituted when at least five individuals
+**Formation floor.** A group is constituted when at least three individuals
 commit in writing to its year-one product. The Field group needs at least one
 person who maintains or actively uses an implementation in the initial
 comparison set. A domain group needs at least one active-inference expert and at
-least one domain practitioner actively working in the domain. The Symposium may
-amend the floor in the provisional Charter.
+least one domain practitioner actively working in the domain. The Charter's
+continuation floor (§3.3) remains five active members.
 
 **Safeguards.** Open membership with no fee and no AII membership required;
 consensus-seeking decisions with formal objections and minority reports;
