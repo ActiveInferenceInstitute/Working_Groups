@@ -59,4 +59,4 @@ requirement. Keep the archival publication distinct from later amendments.
 
 ## Membership discussion
 
-[Compare three, four and five participants](reference/membership_floor.md) across formation, active membership, officer availability and voting. The comparison leaves the adopted Charter unchanged.
+[Compare three, four and five participants](reference/membership_floor.md) across formation, active membership, officer availability and voting. The comparison starts from the Charter's current floors: three to form (§3.4) and five to continue (§3.3).
