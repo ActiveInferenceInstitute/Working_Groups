@@ -10,8 +10,9 @@ blocker: the repository is documents and published paper artifacts.
       §10.3. It is currently announced as forthcoming in the README.
 - [ ] Publish the **AII Intellectual Property Policy, AII-POL-IP-001** referenced
       by Charter §8.5 (to be adopted by the AII Board before final ratification).
-- [ ] Update [`docs/`](docs/) with any amendments made at or after the
-      12–13 November 2026 session (none recorded yet).
+- [x] Record the 19 December 2026 revision to the [provisional Charter](docs/governance/working_group_charter.md#article-iii-membership).
+      Version 1.0.2 sets both membership floors at three.
+- [ ] Record any further changes to the [founding documents](docs/) as they occur.
 
 ## Known defects
 
