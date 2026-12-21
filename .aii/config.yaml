@@ -1,14 +1,14 @@
 # AII sidecar — InstituteOS metadata. Schema: aii_platform.aii_sidecar
 meta:
   sidecar_version: 1.2.1
-  updated: '2026-12-12'
+  updated: '2026-12-21'
 repo:
   name: Working_Groups
   slug: working-groups
   full_name: ActiveInferenceInstitute/Working_Groups
-  description: 'Public home of the Active Inference Institute Working Groups initiative:
-    draft founding documents and the reviewed position paper Coordinating the Field
-    (doi:10.5281/zenodo.23066904).'
+  description: 'Public home of the Active Inference Institute Working Groups initiative,
+    its provisionally adopted Charter and Operating Procedures, and the reviewed
+    position paper Coordinating the Field (doi:10.5281/zenodo.23066904).'
 institute:
   affiliation: institute
   category: governance

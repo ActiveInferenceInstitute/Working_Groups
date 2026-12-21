@@ -1,9 +1,14 @@
 # What changes if a Working Group starts with three, four or five people?
 
-**Discussion note for [issue 3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3).**
-The provisionally adopted [Charter, version 1.0.2](../governance/working_group_charter.md#article-iii-membership)
-sets both the formation floor (§3.4) and the continuation floor (§3.3)
-at three. The four- and five-person options remain proposals.
+The [provisional Charter, version 1.0.2](../governance/working_group_charter.md#article-iii-membership),
+revised on 19 December 2026, sets both the formation floor (§3.4) and the
+continuation floor (§3.3) at three. The [September 2026 paper](../manuscript/20_appendix_a.md#article-iii-membership)
+proposed five for both. [Issue #3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3)
+suggested three or four.
+
+Charter footnote 11 cites [RFC 2418 §2.1](https://www.rfc-editor.org/rfc/rfc2418.html#section-2.1)
+for comparison. Its estimate of four or five people covers IETF management
+roles alongside a larger group of meeting and mailing list participants.
 
 ## Which people count?
 
@@ -21,24 +26,23 @@ A group's formation and its continuing operation have separate tests.
 - **Continuing operation under [§3.3](../governance/working_group_charter.md#article-iii-membership)**
   counts active members. Each must have attended a meeting and
   contributed to a deliverable activity in the preceding six months.
-  A written commitment alone cannot establish both.
+  The Chair tracks participation under [Operating Procedures §7.1](../governance/operating_procedures.md#7-member-participation-and-inactivity).
 - **Leadership under [§§4.1 and 4.1(a)](../governance/working_group_charter.md#article-iv-officers)**
   requires a Chair and Vice Chair. Without elected officers the group
   remains constituted but inactive at its first regular meeting. Vacancies
   that persist for ninety days after constitution pause the group.
 
-Consider three written commitments to a domain product. One person meets both
-role requirements, so the commitments meet the role test and today's formation
-floor of three. The continuation floor is also three, so three active founders
-satisfy §3.3 as well. Any proposal that changes only one of the two floors
-should address the gap between them explicitly.
+Suppose three people commit in writing to an education group's year-one
+product. One is both an active-inference expert and a practising teacher.
+Together they meet §3.4. If only two later meet the six-month activity test,
+the group falls below the minimum in §3.3 despite all three commitments.
 
 ## How many people can make a decision?
 
 The calculations below use [§§6.1–6.3 and 6.8](../governance/working_group_charter.md#article-vi-quorum-and-decision-making).
-Assume the active roster equals the proposed floor, all are eligible and
-all those present vote. Each row describes a possible meeting under that
-scenario. The first two rows are hypothetical.
+Assume all active members are eligible and everyone present votes. The first
+row shows the current minimum. The other rows show how quorum and voting
+thresholds change as the group grows.
 
 | Active members | Quorum | Absences possible with quorum | Routine yes votes at quorum | Final deliverable yes votes at quorum | Final deliverable yes votes at full attendance |
 | ---: | ---: | ---: | ---: | ---: | ---: |

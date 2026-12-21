@@ -84,12 +84,16 @@ written charter with public outputs.
    assessment against the agreed framework.
 4. A published go/no-go on the group's continuation.
 
-**Formation floor.** A group is constituted when at least three individuals
-commit in writing to its year-one product. The Field group needs at least one
+**Membership under the [provisional Charter](docs/governance/working_group_charter.md#article-iii-membership).**
+To form a group, at least three individuals must commit in writing to its
+year-one product (§3.4). The Field group needs at least one
 person who maintains or actively uses an implementation in the initial
 comparison set. A domain group needs at least one active-inference expert and at
-least one domain practitioner actively working in the domain. The Charter's
-continuation floor (§3.3) is also three active members.
+least one domain practitioner actively working in the domain.
+
+To continue, a group needs at least three active members (§3.3). Each must
+have attended a meeting and contributed to a deliverable activity in the
+preceding six months. [See how to count participants and calculate quorum](docs/reference/membership_floor.md).
 
 **Safeguards.** Open membership with no fee and no AII membership required;
 consensus-seeking decisions with formal objections and minority reports;
