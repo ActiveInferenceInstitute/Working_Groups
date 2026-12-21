@@ -55,9 +55,13 @@ referenced by the Charter are not yet published: the **Domain Working Group Char
 
 Begin with the [source edition](manuscript/01_source_edition.md) and use the
 [assessment framework](manuscript/09_assessment_framework.md) to identify a proposed
-coordination practice. Then compare it with the adopted charter before treating it as a
+coordination practice. Then compare it with the provisional Charter before treating it as a
 requirement. Keep the archival publication distinct from later amendments.
 
 ## Membership discussion
 
-[Compare three, four and five participants](reference/membership_floor.md) across formation, active membership, officer availability and voting. The comparison starts from the Charter's current floors: three to form (§3.4) and five to continue (§3.3).
+Under [Charter §§3.3–3.4](governance/working_group_charter.md#article-iii-membership),
+formation requires at least three people who commit in writing to the year-one
+product and together cover the required roles. Continued operation requires
+at least three active members. [Compare groups of three, four and five](reference/membership_floor.md)
+to see how group size affects quorum and voting.
