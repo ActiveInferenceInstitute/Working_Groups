@@ -19,10 +19,11 @@ land here and are recorded in the commit history.
 ## Status
 
 The Working Group Charter and the Operating Procedures were **provisionally
-adopted** on 13 November 2026 at the Charter Development Session of the 6th
-Applied Active Inference Symposium (12–13 November 2026). A 90-day ratification
-period runs to 11 February 2027; final ratification needs a two-thirds
-supermajority of the combined active membership of all constituted groups. The Predecessor Governance Documents and
+adopted** on 13 November 2026 at the Charter Development Session of the Sixth
+Annual Applied Active Inference Symposium (12–13 November 2026). A 90-day
+ratification period runs to 11 February 2027; final ratification needs a
+two-thirds supermajority of the combined active membership of all constituted
+groups. The Predecessor Governance Documents and
 Resources is a reference bibliography. The [session proposal](manuscript/11_charter_session.md)
 describes the adoption process proposed for the session. Two further documents
 referenced by the Charter are not yet published: the **Domain Working Group Charter Template**

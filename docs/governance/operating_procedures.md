@@ -98,8 +98,6 @@ These Operating Procedures supplement the Working Group Charter ([Appendix A](wo
 
 8.1. These Operating Procedures shall be reviewed by the collective Working Groups no later than twelve months after initial adoption and annually thereafter. Proposed amendments shall be circulated to all Working Group members at least thirty days before any vote.[^24]
 
-#
-
 ---
 
 Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). © Active Inference Institute.
@@ -132,7 +130,7 @@ Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 
 [^13]: Implements Charter §7.3. W3C §6.2.1: the Team may refuse a nonconforming publication. The twenty-business-day Liaison clock is proposal-specific. IEEE-SA §5.1.2.1(p)(5)’s twenty-day access clock is a different obligation and is not the source.
 
-[^14]: ICMJE four criteria, quoted in the section: substantial contribution to conception, design, or data; drafting or critical revision; final approval; and accountability… (continued on next page) ([https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)). ICMJE: persons who provided only general supervision, administrative support, or meeting participation are acknowledged, not listed as authors. Already cited in the Charter as note 75.
+[^14]: ICMJE four criteria, quoted in the section: substantial contribution to conception, design, or data; drafting or critical revision; final approval; and accountability… ([https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)). ICMJE: persons who provided only general supervision, administrative support, or meeting participation are acknowledged, not listed as authors. Already cited in the Charter as note 75.
 
 [^15]: Implements Charter §7.4. W3C §6.2.1 publication rules require public, identifiable Technical Reports. Author order by Working Group agreement, AII as institutional publisher, and date, version, and DOI are the local identification block.
 

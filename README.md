@@ -8,7 +8,7 @@
 This repository is the public home of the Active Inference Institute (AII)
 Working Groups initiative and its founding documents. The Working Group Charter
 and Operating Procedures were provisionally adopted on 13 November 2026 at the Charter Development Session of the
-[6th Applied Active Inference Symposium](https://symposium.activeinference.institute/)
+[Sixth Annual Applied Active Inference Symposium](https://symposium.activeinference.institute/)
 (12–13 November 2026; see the [session proposal](docs/manuscript/11_charter_session.md)).
 Share comments on the documents here.
 
@@ -176,6 +176,7 @@ remote.
 | [`AGENTS.md`](AGENTS.md) | Guidance for automated agents working in this repository |
 | [`TODO.md`](TODO.md) | Owner-facing documentation gaps and decisions |
 | [`LICENSE`](LICENSE) | CC BY 4.0 license text |
+| [`skills/`](skills/README.md) | Portable agent skill bundle |
 | [`.aii/`](.aii/README.md) | Committed InstituteOS metadata sidecar |
 
 ## Related resources
