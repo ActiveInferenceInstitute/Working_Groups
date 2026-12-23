@@ -2,7 +2,7 @@
 
 *Active Inference Institute \| For Community Review and Adoption at the November 2026 Symposium*
 
-*For updated version of the Working Group Charter see [https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/working_group_charter.md](https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/working_group_charter.md)*
+*For updated version of the Working Group Charter see [https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/governance/working_group_charter.md](https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/governance/working_group_charter.md)*
 
 ***Predecessor sources.** This Charter draws on governance models of IEEE Technical Committees, the IETF Working Group process (RFC 2418), the W3C Process Document, the IRS Form 1023 sample conflict-of-interest policy, and the ANSI Essential Requirements. Per-provision sources and, where no predecessor applies, the design rationale appear in the footnotes to this appendix. A bibliography of predecessor documents appears in Appendix C.*[^75]
 

@@ -19,7 +19,7 @@ land here and are recorded in the commit history.
 ## Status
 
 The Working Group Charter was **adopted** at the Charter Development Session of
-the 6th Applied Active Inference Symposium, 12–13 November 2026; its Phase 2
+the Sixth Annual Applied Active Inference Symposium, 12–13 November 2026; its Phase 2
 ratification status and deadline are TBD. The status of the Operating
 Procedures after that session is TBD. The Predecessor Governance Documents and
 Resources is a reference bibliography. The [session proposal](manuscript/11_charter_session.md)
