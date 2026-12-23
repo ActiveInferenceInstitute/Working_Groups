@@ -4,8 +4,8 @@
   "tier": "content-data",
   "standard_version": "1.0.0",
   "baseline": {
-    "commit": "e48964a22cc04399476ba19b7ad718dcba5fb23c",
-    "measured_at": "2026-11-10"
+    "commit": "2edb68c2d4d323e27370fdab963574f031bdad28",
+    "measured_at": "2026-12-23"
   },
   "waivers": []
 }
