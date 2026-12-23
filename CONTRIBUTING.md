@@ -7,7 +7,7 @@ The [Charter](docs/governance/working_group_charter.md) and the
 [Operating Procedures](docs/governance/operating_procedures.md) (both provisionally
 adopted on 13 November 2026; ratification period to 11 February 2027) are open to comment and suggested changes; substantive
 changes to the adopted Charter follow its amendment process. The [position paper's session proposal](docs/manuscript/11_charter_session.md)
-describes the agenda and adoption process proposed for the 6th Applied Active
+describes the agenda and adoption process proposed for the Sixth Annual Applied Active
 Inference Symposium, dated 12–13 November 2026.
 
 ## Comment on the founding documents

@@ -2,7 +2,7 @@
 
 *Active Inference Institute Working Groups \| For Community Review and Adoption at the November 2026 Symposium*
 
-*For updated version of Operating Procedures see [https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/operating_procedures.md](https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/operating_procedures.md)*
+*For updated version of Operating Procedures see [https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/governance/operating_procedures.md](https://github.com/ActiveInferenceInstitute/Working_Groups/blob/main/docs/governance/operating_procedures.md)*
 
 These Operating Procedures supplement the Working Group Charter (Appendix A). Where any provision of these Procedures conflicts with the Charter, the Charter controls. Individual Working Groups may adopt Working-Group-specific supplementary procedures, provided those procedures are consistent with both this document and the Charter, and are filed with the AII Liaison.[^139]
 

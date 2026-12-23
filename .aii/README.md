@@ -26,7 +26,7 @@ Institute repositories without touching this project's own content. The schema i
 | Maturity | `wip` |
 | License | `CC-BY-4.0` |
 | Default branch | `main` |
-| Homepage | — |
+| Homepage | <https://activeinference.institute/working-groups/> |
 | Tags | `governance`, `working-groups`, `charter`, `roadmapping` |
 
 ## Capabilities
@@ -35,6 +35,7 @@ Institute repositories without touching this project's own content. The schema i
 - governance-documents
 - citation
 - doi
+- agent-skills
 
 ## Portable tasks
 

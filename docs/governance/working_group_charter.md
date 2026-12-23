@@ -75,7 +75,7 @@
 
 **Section 3.6. SAB participation.** SAB members of the Active Inference Institute may participate in Working Groups in an advisory capacity. SAB participation does not carry voting authority on governance or budget matters, consistent with SAB members' advisory role under AII's governing documents. SAB members who separately join a Working Group as regular members under Section 3.1 participate in that capacity and may vote.[^17]
 
-**Section 3.7. Termination.** Membership may be terminated by a two-thirds vote of the Working Group for conduct inconsistent with this Charter, the Operating Procedures, or AII's policies. The affected member shall be notified in writing and given an opportunity to respond before any vote is taken.[^18]
+**Section 3.7. Termination.** Membership may be terminated by the two-thirds supermajority vote under Section 6.3(c) for conduct inconsistent with this Charter, the Operating Procedures, or AII's policies. The affected member shall be notified in writing and given an opportunity to respond before any vote is taken.[^18]
 
 ## ARTICLE IV: OFFICERS
 
@@ -159,13 +159,13 @@
 
 **Section 10.1. Charter amendment.** This Charter may be amended by a two-thirds supermajority vote of the combined active membership of all constituted Working Groups, provided that the proposed amendment has been circulated to all Working Group members at least thirty days before the vote, and that the AII Board has reviewed and concurred with the proposed change.[^53]
 
-**Section 10.2. Operating Procedures.** Supplementary Operating Procedures for each Working Group may be adopted and amended by a two-thirds supermajority of that Working Group's active members, with notification to the AII Liaison. Operating Procedures may not conflict with this Charter or with AII's governing documents.[^54]
+**Section 10.2. Operating Procedures.** Supplementary Operating Procedures for each Working Group may be adopted and amended by the two-thirds supermajority vote under Section 6.3(b), with notification to the AII Liaison. Operating Procedures may not conflict with this Charter or with AII's governing documents.[^54]
 
 **Section 10.3. Domain Charter Template and Compatibility.** Each domain Working Group operates under a charter derived from the Domain Working Group Charter Template. A domain Working Group may adopt supplementary provisions or modifications, provided they remain compatible with this Charter's open-membership, publication, shared-assessment-framework, and stop-rule provisions. Compatibility is determined by the Field Working Group as a process check. Compatibility review does not extend to scientific or technical judgments of the domain Working Group. Field products are adopted by the Field Working Group, with notice to constituted domain groups. Domain products are adopted by that domain Working Group.[^55]
 
 ## ARTICLE XI: DISSOLUTION AND WITHDRAWAL OF THE CONVENER
 
-**Section 11.1. Dissolution.** A Working Group may be dissolved only by a two-thirds supermajority vote of its active members. The AII Board may not dissolve a Working Group.[^56]
+**Section 11.1. Dissolution.** A Working Group may be dissolved only by the two-thirds supermajority vote under Section 6.3(d). The AII Board may not dissolve a Working Group.[^56]
 
 **Section 11.2. Records on dissolution.** Upon self-dissolution, if AII is then the convener, the Working Group's official records shall be transferred to AII for archiving, and any unpublished deliverables in progress shall be documented with their current status. If AII is not then the convener, the records remain with the Working Group unless its members transfer them.[^57]
 
@@ -271,7 +271,7 @@ Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 
 [^40]: W3C §6.2.1 publication rules cover naming, status information, and form. RFC 2418 §7.3 and §7.5 require identified, formatted documents in the Internet-Drafts directory. Naming the Working Group, acknowledging AII as convener, and carrying AII date and version conventions are the local identification rule.
 
-[^41]: International Committee of Medical Journal Editors, "Defining the Role of Authors and Contributors," Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, updated 2022, [https://www.icmje.org.](https://www.icmje.org.)
+[^41]: International Committee of Medical Journal Editors, "Defining the Role of Authors and Contributors," Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals, updated 2022, [https://www.icmje.org](https://www.icmje.org)
 
 [^42]: ICMJE, “Defining the Role of Authors and Contributors,” four-criteria authorship (already cited as note 75). ICMJE also recognizes group-name authorship. The split—ICMJE or comparable standards for journal and conference papers; a Contributors section for technical reports and policy briefs—is proposal-specific, because not every official output is a scholarly article.
 
