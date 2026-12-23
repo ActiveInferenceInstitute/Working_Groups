@@ -46,6 +46,7 @@
 | `TODO.md` | `doc` | Owner-facing documentation gaps, defects, and decisions. |
 | `CITATION.cff` | `citation` | Machine-readable citation metadata. |
 | `docs` | `doc` | Documentation tree. |
+| `skills` | `doc` | Portable agent skill bundle. |
 | `paper` | `publication` | Published paper artifacts. |
 
 ## Portable tasks

@@ -1,11 +1,12 @@
 # AII sidecar — InstituteOS metadata. Schema: aii_platform.aii_sidecar
 meta:
   sidecar_version: 1.2.1
-  updated: '2026-12-12'
+  updated: '2026-12-22'
 repo:
   name: Working_Groups
   slug: working-groups
   full_name: ActiveInferenceInstitute/Working_Groups
+  homepage: https://activeinference.institute/working-groups/
   description: 'Public home of the Active Inference Institute Working Groups initiative:
     draft founding documents and the reviewed position paper Coordinating the Field
     (doi:10.5281/zenodo.23066904).'
@@ -55,6 +56,9 @@ artifacts:
 - path: docs
   kind: doc
   description: Documentation tree.
+- path: skills
+  kind: doc
+  description: Portable agent skill bundle.
 - path: paper
   kind: publication
   description: Published paper artifacts.
@@ -64,6 +68,8 @@ provenance:
     doi: 10.5281/zenodo.23066904
     text: Active Inference Institute — Working_Groups.
 instituteos:
+  dashboard_mode: repos
+  registries: []
   tags:
   - governance
   - working-groups
@@ -74,6 +80,11 @@ capabilities:
 - governance-documents
 - citation
 - doi
+- agent-skills
+integration:
+  analytics: true
+  dashboard: true
+  sync: pull
 tasks:
   docs:
     cmd: ls docs
