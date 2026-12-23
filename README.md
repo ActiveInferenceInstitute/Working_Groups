@@ -7,9 +7,9 @@
 
 This repository is the public home of the Active Inference Institute (AII)
 Working Groups initiative and its founding documents. The Working Group Charter
-was adopted at the Charter Development Session of the
-[Sixth Annual Applied Active Inference Symposium](https://symposium.activeinference.institute/),
-12–13 November 2026 (see the [session proposal](docs/manuscript/11_charter_session.md)).
+and Operating Procedures were provisionally adopted on 13 November 2026 at the Charter Development Session of the
+[Sixth Annual Applied Active Inference Symposium](https://symposium.activeinference.institute/)
+(12–13 November 2026; see the [session proposal](docs/manuscript/11_charter_session.md)).
 Share comments on the documents here.
 
 - **Website:** <https://activeinference.institute/working-groups/>
@@ -43,8 +43,8 @@ is in [`docs/README.md`](docs/README.md).
 
 | Document | Version | Source in the position paper |
 | --- | --- | --- |
-| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.0 (adopted, Nov 2026 session) | Appendix A |
-| [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (draft; status TBD) | Appendix B |
+| [Working Group Charter](docs/governance/working_group_charter.md) | 1.0.2 (provisionally adopted 13 Nov 2026; ratification period to 11 Feb 2027) | Appendix A |
+| [Operating Procedures](docs/governance/operating_procedures.md) | 1.0.0 (provisionally adopted 13 Nov 2026; ratification period to 11 Feb 2027) | Appendix B |
 | [Predecessor Governance Documents and Resources](docs/reference/predecessor_documents.md) | 1.0.0 | Appendix C |
 
 The files in [`docs/`](docs/) are the living versions of the paper's
@@ -84,12 +84,16 @@ written charter with public outputs.
    assessment against the agreed framework.
 4. A published go/no-go on the group's continuation.
 
-**Formation floor.** A group is constituted when at least five individuals
-commit in writing to its year-one product. The Field group needs at least one
+**Membership under the [provisional Charter](docs/governance/working_group_charter.md#article-iii-membership).**
+To form a group, at least three individuals must commit in writing to its
+year-one product (§3.4). The Field group needs at least one
 person who maintains or actively uses an implementation in the initial
 comparison set. A domain group needs at least one active-inference expert and at
-least one domain practitioner actively working in the domain. The Symposium may
-amend the floor in the provisional Charter.
+least one domain practitioner actively working in the domain.
+
+To continue, a group needs at least three active members (§3.3). Each must
+have attended a meeting and contributed to a deliverable activity in the
+preceding six months. [See how to count participants and calculate quorum](docs/reference/membership_floor.md).
 
 **Safeguards.** Open membership with no fee and no AII membership required;
 consensus-seeking decisions with formal objections and minority reports;
@@ -134,9 +138,10 @@ The position paper proposed this sequence for reviewing and adopting the drafts.
 | Phase 2 — within 90 days | Ratification of the final documents by a two-thirds supermajority of the combined active membership; confirmation of the framework starting text; Year One Work Plans; officer elections under the ratified Charter. |
 | Within 12 months | Pilot evaluation and stop rule (Charter Article XII). |
 
-**Outcome so far.** Phase 1: the Charter was adopted at the 12–13 November 2026
-session; the status of the Operating Procedures, which groups were constituted
-and the interim officers are TBD. Phase 2: ratification status and deadline TBD.
+**Outcome so far.** Phase 1: the Charter and Operating Procedures were
+provisionally adopted on 13 November 2026; which groups were constituted and the
+interim officers are TBD. Phase 2: the 90-day ratification period runs to
+11 February 2027; the ratification outcome is pending.
 
 ## How to participate
 

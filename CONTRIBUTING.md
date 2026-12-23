@@ -3,9 +3,9 @@
 Thank you for helping shape the Active Inference Institute Working Groups.
 Everything here is public, and so is every comment.
 
-The [Charter](docs/governance/working_group_charter.md) (adopted at the 12–13 November
-2026 session) and the [Operating Procedures](docs/governance/operating_procedures.md)
-(status after that session TBD) are open to comment and suggested changes; substantive
+The [Charter](docs/governance/working_group_charter.md) and the
+[Operating Procedures](docs/governance/operating_procedures.md) (both provisionally
+adopted on 13 November 2026; ratification period to 11 February 2027) are open to comment and suggested changes; substantive
 changes to the adopted Charter follow its amendment process. The [position paper's session proposal](docs/manuscript/11_charter_session.md)
 describes the agenda and adoption process proposed for the Sixth Annual Applied Active
 Inference Symposium, dated 12–13 November 2026.

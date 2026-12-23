@@ -7,9 +7,9 @@ repo:
   slug: working-groups
   full_name: ActiveInferenceInstitute/Working_Groups
   homepage: https://activeinference.institute/working-groups/
-  description: 'Public home of the Active Inference Institute Working Groups initiative:
-    draft founding documents and the reviewed position paper Coordinating the Field
-    (doi:10.5281/zenodo.23066904).'
+  description: 'Public home of the Active Inference Institute Working Groups initiative,
+    its provisionally adopted Charter and Operating Procedures, and the reviewed
+    position paper Coordinating the Field (doi:10.5281/zenodo.23066904).'
 institute:
   affiliation: institute
   category: governance
