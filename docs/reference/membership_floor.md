@@ -1,9 +1,14 @@
 # What changes if a Working Group starts with three, four or five people?
 
-**Discussion note for [issue 3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3).**
-The adopted [Charter, version 1.0.0](../governance/working_group_charter.md#article-iii-membership)
-sets both thresholds at five. The three- and four-person options remain
-proposals.
+The [provisional Charter, version 1.0.2](../governance/working_group_charter.md#article-iii-membership),
+revised on 19 December 2026, sets both the formation floor (§3.4) and the
+continuation floor (§3.3) at three. The [September 2026 paper](../manuscript/20_appendix_a.md#article-iii-membership)
+proposed five for both. [Issue #3](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/3)
+suggested three or four.
+
+Charter footnote 11 cites [RFC 2418 §2.1](https://www.rfc-editor.org/rfc/rfc2418.html#section-2.1)
+for comparison. Its estimate of four or five people covers IETF management
+roles alongside a larger group of meeting and mailing list participants.
 
 ## Which people count?
 
@@ -14,32 +19,30 @@ A group's formation and its continuing operation have separate tests.
   A field group needs a maintainer or active user of an implementation
   in the initial comparison. A domain group needs both active-inference
   expertise and an active practitioner in its domain. One person can meet
-  both domain requirements and still counts once. If five people commit
+  both domain requirements and still counts once. If three people commit
   in writing but none has active-inference expertise, §3.4(b) allows a
   Scientific Advisory Board member or another active-inference expert
   to volunteer as a regular member to supply that role.
 - **Continuing operation under [§3.3](../governance/working_group_charter.md#article-iii-membership)**
   counts active members. Each must have attended a meeting and
   contributed to a deliverable activity in the preceding six months.
-  A written commitment alone cannot establish both.
+  The Chair tracks participation under [Operating Procedures §7.1](../governance/operating_procedures.md#7-member-participation-and-inactivity).
 - **Leadership under [§§4.1 and 4.1(a)](../governance/working_group_charter.md#article-iv-officers)**
   requires a Chair and Vice Chair. Without elected officers the group
   remains constituted but inactive at its first regular meeting. Vacancies
   that persist for ninety days after constitution pause the group.
 
-Consider four written commitments to a domain product. One person meets both
-role requirements. The proposal meets the role test but remains below today's
-formation floor. With a four-person formation floor it could qualify. If
-the operating floor stayed at five, even four active founders would still
-need another active member to satisfy §3.3. A proposal to change only
-formation should address that gap explicitly.
+Suppose three people commit in writing to an education group's year-one
+product. One is both an active-inference expert and a practising teacher.
+Together they meet §3.4. If only two later meet the six-month activity test,
+the group falls below the minimum in §3.3 despite all three commitments.
 
 ## How many people can make a decision?
 
 The calculations below use [§§6.1–6.3 and 6.8](../governance/working_group_charter.md#article-vi-quorum-and-decision-making).
-Assume the active roster equals the proposed floor, all are eligible and
-all those present vote. Each row describes a possible meeting under that
-scenario. The first two rows are hypothetical.
+Assume all active members are eligible and everyone present votes. The first
+row shows the current minimum. The other rows show how quorum and voting
+thresholds change as the group grows.
 
 | Active members | Quorum | Absences possible with quorum | Routine yes votes at quorum | Final deliverable yes votes at quorum | Final deliverable yes votes at full attendance |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -81,5 +84,5 @@ active roster through a recusal or abstention alone.
    vote, Board review and concurrence, and two-thirds approval of the
    combined active membership of all constituted groups are required.
    The final-deliverable vote counts above do not give the amendment
-   threshold. The [document status](../README.md#status) lists Phase 2
-   ratification and its deadline as undetermined.
+   threshold. The [document status](../README.md#status) gives the ratification
+   period as running to 11 February 2027.

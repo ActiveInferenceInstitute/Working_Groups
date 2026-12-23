@@ -10,8 +10,9 @@ blocker: the repository is documents and published paper artifacts.
       §10.3. It is currently announced as forthcoming in the README.
 - [ ] Publish the **AII Intellectual Property Policy, AII-POL-IP-001** referenced
       by Charter §8.5 (to be adopted by the AII Board before final ratification).
-- [ ] Update [`docs/`](docs/) with any amendments made at or after the
-      12–13 November 2026 session (none recorded yet).
+- [x] Record the 19 December 2026 revision to the [provisional Charter](docs/governance/working_group_charter.md#article-iii-membership).
+      Version 1.0.2 sets both membership floors at three.
+- [ ] Record any further changes to the [founding documents](docs/) as they occur.
 
 ## Known defects
 
@@ -27,10 +28,12 @@ blocker: the repository is documents and published paper artifacts.
 ## Owner decisions
 
 - [x] Adopt the Charter at the Charter Development Session (12–13 November
-      2026): adopted.
-- [ ] Record the Operating Procedures' status after the session (TBD).
+      2026): provisionally adopted on 13 November 2026.
+- [x] Record the Operating Procedures' status after the session: provisionally
+      adopted on 13 November 2026.
 - [ ] Record which groups were constituted and the interim officers (TBD).
-- [ ] Record the Phase 2 ratification deadline and outcome (TBD).
+- [x] Record the Phase 2 ratification deadline: 11 February 2027.
+- [ ] Record the Phase 2 ratification outcome (pending).
 - [ ] Decide whether to add CI (for example a Markdown link check). It is
       deliberately absent today; there is no code or dependency surface.
 - [ ] Appoint the non-voting AII Liaison required by the Charter once groups are

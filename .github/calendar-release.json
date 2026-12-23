@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "repository": "ActiveInferenceInstitute/Working_Groups",
+  "tag": "v2026.12.16",
+  "mode": "snapshot",
+  "anchors": [
+    "README.md",
+    "CONTRIBUTING.md",
+    "CITATION.cff",
+    "docs/governance/operating_procedures.md",
+    "docs/governance/working_group_charter.md"
+  ],
+  "rationale": "Governance documents retain their effective versions and the working-group publication keeps its DOI."
+}

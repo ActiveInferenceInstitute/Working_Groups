@@ -1,13 +1,14 @@
 # Active Inference Institute Working Groups — Operating Procedures
 
-*Version 1.0.0 (draft) · September 2026 · Active Inference Institute Working Groups · For Community Review and Adoption at the November 2026 Symposium*
+*Version 1.0.0 · September 2026 · provisionally adopted 13 November 2026 · Active Inference Institute Working Groups*
 
-> **Status: draft for community review.** This document is offered as a starting draft for adoption,
-> amendment, or replacement at the Charter Development Session of the Sixth Annual Applied Active
-> Inference Symposium (November 2026). It carries no force until adopted under the process described
-> in the position paper (provisional adoption at the Symposium; ratification within 90 days).
+> **Status: provisionally adopted.** These Operating Procedures were provisionally adopted on
+> 13 November 2026 at the Charter Development Session of the Sixth Annual Applied Active Inference
+> Symposium (12–13 November 2026). A 90-day ratification period runs to 11 February 2027, under the
+> process described in the position paper.
 >
-> **Status after the 12–13 November 2026 session: TBD.**
+> **Version note.** Version 1.0.0 is the version provisionally adopted on 13 November 2026. Any later
+> amendment will be recorded here with a new version number and in this repository's commit history.
 >
 > **Source.** Appendix B of *Coordinating the Field: The Case for Ecosystem-Level Technology Roadmapping and Community Working Groups in Active Inference*, Active Inference Institute Working Paper Series, Version 1.0.0, September 2026, [doi:10.5281/zenodo.23066904](https://doi.org/10.5281/zenodo.23066904).
 > This file is the living version of that appendix: where it differs from the published PDF, this
