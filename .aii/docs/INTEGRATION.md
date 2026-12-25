@@ -48,6 +48,8 @@
 | `docs` | `doc` | Documentation tree. |
 | `skills` | `doc` | Portable agent skill bundle. |
 | `paper` | `publication` | Published paper artifacts. |
+| `scripts/check_markdown_links.py` | `tool` | Offline Markdown link and anchor check run in CI. |
+| `.github/workflows/markdown-links.yml` | `code` | CI workflow running the Markdown link check on pushes and pull requests. |
 
 ## Portable tasks
 
@@ -55,6 +57,7 @@
 | --- | --- | --- | --- |
 | `docs` | `ls docs` | `.` | List documentation. |
 | `inventory` | `git ls-files` | `.` | List tracked documents and paper artifacts. |
+| `links` | `python3 scripts/check_markdown_links.py` | `.` | Check relative Markdown links and heading anchors offline. |
 
 ## Validation
 

@@ -63,6 +63,12 @@ artifacts:
 - path: paper
   kind: publication
   description: Published paper artifacts.
+- path: scripts/check_markdown_links.py
+  kind: tool
+  description: Offline Markdown link and anchor check run in CI.
+- path: .github/workflows/markdown-links.yml
+  kind: code
+  description: CI workflow running the Markdown link check on pushes and pull requests.
 provenance:
   license: CC-BY-4.0
   citation:
@@ -93,6 +99,9 @@ tasks:
   inventory:
     cmd: git ls-files
     description: List tracked documents and paper artifacts.
+  links:
+    cmd: python3 scripts/check_markdown_links.py
+    description: Check relative Markdown links and heading anchors offline.
 docs:
 - README.md
 - AGENTS.md
