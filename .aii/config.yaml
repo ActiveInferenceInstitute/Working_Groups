@@ -1,7 +1,7 @@
 # AII sidecar — InstituteOS metadata. Schema: aii_platform.aii_sidecar
 meta:
   sidecar_version: 1.2.1
-  updated: '2026-12-22'
+  updated: '2026-12-24'
 repo:
   name: Working_Groups
   slug: working-groups
@@ -22,6 +22,7 @@ ecosystem:
     relation: referenced-by
     note: Federated via the InstituteOS .aii manifest.
   - repo: ActiveInferenceInstitute/Active_Inference_Ontology
+    relation: references
     note: Listed as a starting point for the proposed Field Working Group's terminology
       work; no ontology content is vendored here.
   - repo: ActiveInferenceInstitute/ActiveInferenceJournal

@@ -176,6 +176,7 @@ remote.
 | [`AGENTS.md`](AGENTS.md) | Guidance for automated agents working in this repository |
 | [`TODO.md`](TODO.md) | Owner-facing documentation gaps and decisions |
 | [`LICENSE`](LICENSE) | CC BY 4.0 license text |
+| [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) | Offline Markdown link and anchor check run in CI |
 | [`skills/`](skills/README.md) | Portable agent skill bundle |
 | [`.aii/`](.aii/README.md) | Committed InstituteOS metadata sidecar |
 

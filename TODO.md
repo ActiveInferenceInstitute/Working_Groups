@@ -23,7 +23,7 @@ blocker: the repository is documents and published paper artifacts.
 
 - None. There is no build, packaging, or test suite. Reading the repository
   requires only a Markdown viewer and, for the paper artifacts, a PDF/DOCX/EPUB
-  reader.
+  reader. The offline Markdown link check needs only Python 3.
 
 ## Owner decisions
 
@@ -34,8 +34,9 @@ blocker: the repository is documents and published paper artifacts.
 - [ ] Record which groups were constituted and the interim officers (TBD).
 - [x] Record the Phase 2 ratification deadline: 11 February 2027.
 - [ ] Record the Phase 2 ratification outcome (pending).
-- [ ] Decide whether to add CI (for example a Markdown link check). It is
-      deliberately absent today; there is no code or dependency surface.
+- [x] Add an offline Markdown link and anchor check:
+      [`scripts/check_markdown_links.py`](scripts/check_markdown_links.py) runs in
+      CI through [`.github/workflows/markdown-links.yml`](.github/workflows/markdown-links.yml).
 - [ ] Appoint the non-voting AII Liaison required by the Charter once groups are
       constituted.
 - [ ] Decide the eventual home of the adopted governance documents if they move

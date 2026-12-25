@@ -33,7 +33,9 @@ not amend the Charter or Operating Procedures. The documents change only through
 the adoption process they describe (provisional adoption at the Symposium and
 ratification within 90 days) and, once ratified, through Charter Article X.
 Maintainers may merge editorial fixes (typos, broken links, formatting) that do
-not change meaning.
+not change meaning. Before opening a pull request, run
+`python3 scripts/check_markdown_links.py` to verify relative links and heading
+anchors.
 
 The position paper in [`paper/`](paper/) is a fixed copy of the published
 Zenodo record ([doi:10.5281/zenodo.23066904](https://doi.org/10.5281/zenodo.23066904))
