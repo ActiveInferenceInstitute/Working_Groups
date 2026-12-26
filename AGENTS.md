@@ -23,6 +23,8 @@ Public home of the Active Inference Institute Working Groups initiative: foundin
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | Comment and change-proposal process |
 | [`TODO.md`](TODO.md) | Owner-facing open items |
 | [`CITATION.cff`](CITATION.cff) | Citation metadata |
+| [`scripts/`](scripts/check_markdown_links.py) | Repository maintenance scripts (offline Markdown link and anchor check) |
+| `.github/` | Workflow definitions, including the Markdown link check |
 | [`.aii/`](.aii/README.md) | InstituteOS metadata sidecar |
 
 ## Documentation conventions
@@ -33,8 +35,9 @@ Public home of the Active Inference Institute Working Groups initiative: foundin
 - When you edit a governance document, update its version line and any
   cross-reference in the other `docs/` files that names it.
 - Do not edit the files in `paper/`; they mirror the Zenodo publication record.
-- Keep relative links valid: check that every path you add resolves from the
-  file that contains it.
+- Keep relative links and heading anchors valid: `python3 scripts/check_markdown_links.py`
+  checks every Markdown file offline, and the `Markdown links` GitHub Actions
+  workflow runs the same check on pushes to `main` and pull requests.
 - The two referenced documents that do not exist yet (Domain Working Group
   Charter Template and AII-POL-IP-001) are described as forthcoming in the
   README and Charter; do not create placeholder files for them.
@@ -45,6 +48,7 @@ Public home of the Active Inference Institute Working Groups initiative: foundin
 | --- | --- | --- |
 | `docs` | `ls docs` | `.` |
 | `inventory` | `git ls-files` | `.` |
+| `links` | `python3 scripts/check_markdown_links.py` | `.` |
 
 ## InstituteOS sidecar
 

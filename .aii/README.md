@@ -43,6 +43,7 @@ Institute repositories without touching this project's own content. The schema i
 | --- | --- | --- | --- |
 | `docs` | `ls docs` | `.` | List documentation. |
 | `inventory` | `git ls-files` | `.` | List tracked documents and paper artifacts. |
+| `links` | `python3 scripts/check_markdown_links.py` | `.` | Check relative Markdown links and heading anchors offline. |
 
 ## Links
 
