@@ -5,8 +5,13 @@ This is a Template-renderable source edition of the full CC BY 4.0 position pape
 Transcribed from the published Word edition, version 1.0.0, [Published Working Paper on Zenodo](https://doi.org/10.5281/zenodo.23066904). This edition regenerates pagination and omits the original fixed-page contents list. Wide tables are presented as labeled row records. The living Charter and Procedures retain their own governance versions.
 
 The numbered Markdown sections assemble in filename order. `config.yaml` defines
-publication metadata and PDF output. `preamble.md` supplies LaTeX configuration,
-and `references.bib` supplies machine-readable citations.
+publication metadata and PDF output. `preamble.md` supplies LaTeX configuration.
+
+The published paper’s [formatted bibliography](99_references.md) is the final
+numbered section. It lists the works cited in the footnotes in Chicago
+notes-bibliography style. To cite *Coordinating the Field* itself, use the
+single `ober2026` record in [`references.bib`](references.bib). That file
+contains no BibTeX records for the works in the formatted bibliography.
 
 ## Render and verify
 
