@@ -30,6 +30,21 @@ referenced by the Charter are not yet published: the **Domain Working Group Char
 (Charter §10.3) and the **AII Intellectual Property Policy, AII-POL-IP-001**
 (Charter §8.5).
 
+### Before ratification
+
+Under [Charter §§8.1 and 8.5](governance/working_group_charter.md#article-viii-intellectual-property),
+the AII Board must adopt the IP policy. AII must make the policy public
+before the vote and give Working Group members written notice of the adopted
+policy **at least 30 days before the vote**. The IP Contribution Agreement
+must be consistent with the policy. The end of the ratification period
+does not establish a vote date or prove that notice was given.
+
+Under [Charter §10.3](governance/working_group_charter.md#article-x-amendment),
+each domain group derives its charter from the Domain Working Group Charter
+Template. The Field Working Group checks compatibility. The
+[publication checklist](../TODO.md#documentation-gaps) tracks both documents
+and the evidence needed to update this index.
+
 ## How these documents change
 
 - Comment on a provision by [opening an issue](https://github.com/ActiveInferenceInstitute/Working_Groups/issues/new)
